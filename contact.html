@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | The Fraud Report</title>
+  <meta name="description" content="Contact The Fraud Report to discuss fraud and risk, collaborate on the annual fraud report, or explore advisory opportunities." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="The Fraud Report home">
+        <img src="assets/logo.png" alt="The Fraud Report logo" class="brand-logo" />
+      </a>
+
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="fraud-report.html">The Fraud Report</a>
+        <a href="about.html">About Us</a>
+        <a class="active btn btn-nav" href="contact.html">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="inner-hero">
+      <div class="container inner-hero-grid">
+        <div>
+          <span class="eyebrow">Contact Us</span>
+          <h1>Get in touch with The Fraud Report.</h1>
+          <p class="lead">
+            Contact us to discuss fraud and risk, collaborate on the annual fraud report, or explore advisory opportunities.
+          </p>
+        </div>
+
+        <aside class="glass-card hero-card small">
+          <p class="panel-kicker">Get in touch to</p>
+          <ul class="tick-list">
+            <li>Discuss fraud and risk</li>
+            <li>Collaborate on the annual report</li>
+            <li>Explore advisory opportunities</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="glass-card contact-info">
+          <h2>Direct contact</h2>
+          <div class="info-list">
+            <div>
+              <span>Email</span>
+              <strong><a href="mailto:jared@thefraudreport.com.au">jared@thefraudreport.com.au</a></strong>
+            </div>
+            <div>
+              <span>Website</span>
+              <strong>thefraudreport.com.au</strong>
+            </div>
+            <div>
+              <span>Focus</span>
+              <strong>Fraud, scams, financial crime, AML and risk</strong>
+            </div>
+          </div>
+
+          <div class="contact-note">
+            <a class="btn" href="mailto:jared@thefraudreport.com.au">Email Jared</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="glass-card contact-form">
+          <h2>Send an enquiry</h2>
+
+          <label for="name">Full name</label>
+          <input id="name" name="name" type="text" placeholder="Your full name" required>
+
+          <label for="company">Company</label>
+          <input id="company" name="company" type="text" placeholder="Your company">
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="service">What is your enquiry about?</label>
+          <select id="service" name="service">
+            <option>Fraud education</option>
+            <option>Annual fraud report</option>
+            <option>Business collaboration</option>
+            <option>Advisory opportunity</option>
+            <option>General enquiry</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell us a bit about your enquiry." required></textarea>
+
+          <button type="submit" class="btn">Submit enquiry</button>
+          <p id="formMessage" class="form-message"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="The Fraud Report logo" class="footer-logo" />
+        <div>
+          <strong>The Fraud Report</strong>
+          <p>Fraud education, insight and annual reporting.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="fraud-report.html">The Fraud Report</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
